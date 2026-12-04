@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-03",
+  "last_morning": "2026-12-04",
   "last_evening": null,
   "telegram_offset": 361685610,
   "leetcode": {
@@ -91,12 +91,12 @@
     "https://www.statnews.com/2026/11/21/stat-letters-to-editor-medical-school-pediatric-emergency-care/?utm_campaign=rss",
     "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
     "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-    "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss"
+    "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
+    "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+    "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+    "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss"
   ],
   "recent_assignments": [
-    "Medicine: Write down one question today's Medicine reading raised, and spend 15 min answering it.",
-    "Finance: Define the 'Quality' investing factor in two sentences, noting two specific balance sheet or profitability metrics (such as return on equity or low leverage) that funds use to screen for it.",
-    "Data Science: Draft a short list of three specific validation checks (e.g., JSON schema adherence, banned substring regex, confidence threshold) you would place in an LLM agent guardrail pipeline.",
     "Medicine: Write two sentences distinguishing 'overall survival' (OS) from 'recurrence-free survival' (RFS) as clinical trial efficacy endpoints in oncology.",
     "Finance: Connect today's Finance article to something from class or a project you're working on.",
     "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
@@ -133,10 +133,13 @@
     "Medicine: Find one term in today's Medicine article you didn't know; explain it in 2 sentences.",
     "Finance: Summarize today's Finance article in one tweet-length sentence.",
     "Data Science: Summarize today's Data Science article in one tweet-length sentence.",
-    "Medicine: Summarize today's Medicine article in one tweet-length sentence."
+    "Medicine: Summarize today's Medicine article in one tweet-length sentence.",
+    "Finance: Connect today's Finance article to something from class or a project you're working on.",
+    "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
+    "Medicine: Connect today's Medicine article to something from class or a project you're working on."
   ],
   "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "leetcode": "two-sum"
   }
 }
