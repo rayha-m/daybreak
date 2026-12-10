@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-04",
+  "last_morning": "2026-12-10",
   "last_evening": null,
   "telegram_offset": 361685610,
   "leetcode": {
@@ -94,12 +94,10 @@
     "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
     "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
     "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-    "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss"
+    "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
+    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
   ],
   "recent_assignments": [
-    "Medicine: Write two sentences distinguishing 'overall survival' (OS) from 'recurrence-free survival' (RFS) as clinical trial efficacy endpoints in oncology.",
-    "Finance: Connect today's Finance article to something from class or a project you're working on.",
-    "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
     "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
     "Finance: Find one term in today's Finance article you didn't know; explain it in 2 sentences.",
     "Data Science: Find one term in today's Data Science article you didn't know; explain it in 2 sentences.",
@@ -136,10 +134,13 @@
     "Medicine: Summarize today's Medicine article in one tweet-length sentence.",
     "Finance: Connect today's Finance article to something from class or a project you're working on.",
     "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
-    "Medicine: Connect today's Medicine article to something from class or a project you're working on."
+    "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
+    "Finance: Review the November CPI inflation report in fin5 and write a short paragraph explaining how a 3.7% annual inflation rate influences corporate earnings expectations and equity valuations.",
+    "Data Science: Spin up a quick Python notebook to explore zero-shot text classification metrics, drawing inspiration from the Scikit-Ollama benchmarking techniques discussed in dat0.",
+    "Medicine: Write a 3-sentence summary of how AI and robotics automate IVF sperm selection based on med4, noting data inputs and clinical advantages."
   ],
   "today": {
-    "date": "2026-12-04",
+    "date": "2026-12-10",
     "leetcode": "two-sum"
   }
 }
