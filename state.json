@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-10",
+  "last_morning": "2026-12-11",
   "last_evening": "2026-12-10",
   "telegram_offset": 361685610,
   "leetcode": {
@@ -95,12 +95,12 @@
     "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
     "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
     "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+    "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+    "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss"
   ],
   "recent_assignments": [
-    "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
-    "Finance: Find one term in today's Finance article you didn't know; explain it in 2 sentences.",
-    "Data Science: Find one term in today's Data Science article you didn't know; explain it in 2 sentences.",
     "Medicine: Find one term in today's Medicine article you didn't know; explain it in 2 sentences.",
     "Finance: Connect today's Finance article to something from class or a project you're working on.",
     "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
@@ -137,10 +137,13 @@
     "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
     "Finance: Review the November CPI inflation report in fin5 and write a short paragraph explaining how a 3.7% annual inflation rate influences corporate earnings expectations and equity valuations.",
     "Data Science: Spin up a quick Python notebook to explore zero-shot text classification metrics, drawing inspiration from the Scikit-Ollama benchmarking techniques discussed in dat0.",
-    "Medicine: Write a 3-sentence summary of how AI and robotics automate IVF sperm selection based on med4, noting data inputs and clinical advantages."
+    "Medicine: Write a 3-sentence summary of how AI and robotics automate IVF sperm selection based on med4, noting data inputs and clinical advantages.",
+    "Finance: Find one term in today's Finance article you didn't know; explain it in 2 sentences.",
+    "Data Science: Find one term in today's Data Science article you didn't know; explain it in 2 sentences.",
+    "Medicine: Find one term in today's Medicine article you didn't know; explain it in 2 sentences."
   ],
   "today": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "leetcode": "two-sum"
   }
 }
