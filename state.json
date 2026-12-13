@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-12",
+  "last_morning": "2026-12-13",
   "last_evening": "2026-12-12",
   "telegram_offset": 361685612,
   "leetcode": {
@@ -101,12 +101,12 @@
     "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
     "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
     "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
-    "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss"
+    "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+    "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+    "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
+    "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
   ],
   "recent_assignments": [
-    "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
-    "Finance: Read today's Finance article and write 3 bullet points on what you learned.",
-    "Data Science: Read today's Data Science article and write 3 bullet points on what you learned.",
     "Medicine: Read today's Medicine article and write 3 bullet points on what you learned.",
     "Finance: Find one term in today's Finance article you didn't know; explain it in 2 sentences.",
     "Data Science: Find one term in today's Data Science article you didn't know; explain it in 2 sentences.",
@@ -143,10 +143,13 @@
     "Medicine: Find one term in today's Medicine article you didn't know; explain it in 2 sentences.",
     "Finance: Define what an activist investor is and list two specific operational or capital allocation demands an activist might make on a firm holding large cash reserves.",
     "Data Science: Write a 5-line Python function implementing pinball loss for quantile tau = 0.90 and test it on a dummy array of true versus predicted values.",
-    "Medicine: Research the biological difference between traditional CRISPR-Cas9 cut-and-repair and Beam's base editing, writing down two sentences on why base editing reduces off-target insertion-deletion risks."
+    "Medicine: Research the biological difference between traditional CRISPR-Cas9 cut-and-repair and Beam's base editing, writing down two sentences on why base editing reduces off-target insertion-deletion risks.",
+    "Finance: Summarize today's Finance article in one tweet-length sentence.",
+    "Data Science: Summarize today's Data Science article in one tweet-length sentence.",
+    "Medicine: Summarize today's Medicine article in one tweet-length sentence."
   ],
   "today": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "leetcode": "two-sum"
   }
 }
