@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-17",
+  "last_morning": "2026-12-18",
   "last_evening": "2026-12-15",
   "telegram_offset": 361685612,
   "leetcode": {
@@ -110,12 +110,12 @@
     "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
     "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
     "https://opencode.ai/changelog/v2.6.0",
-    "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss"
+    "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
+    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+    "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+    "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss"
   ],
   "recent_assignments": [
-    "Medicine: Summarize in 3 sentences how AAV gene therapies deliver genetic material into cells and why insertional mutagenesis poses a safety challenge for regulators.",
-    "Finance: Explain in 3 sentences why a major firm might choose to accelerate share repurchases even during a quarter with declining operating earnings.",
-    "Data Science: Write a 5-line pandas snippet that creates lag features (t-1, t-5) and a 7-day rolling mean for a daily time-series DataFrame.",
     "Medicine: Write 2-3 sentences explaining the distinction between a surrogate endpoint (like reducing Lp(a) levels) and a primary clinical endpoint (like reducing heart attacks).",
     "Finance: Summarize today's Finance article in one tweet-length sentence.",
     "Data Science: Summarize today's Data Science article in one tweet-length sentence.",
@@ -152,10 +152,13 @@
     "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
     "Finance: Write down one question today's Finance reading raised, and spend 15 min answering it.",
     "Data Science: Write down one question today's Data Science reading raised, and spend 15 min answering it.",
-    "Medicine: Write down one question today's Medicine reading raised, and spend 15 min answering it."
+    "Medicine: Write down one question today's Medicine reading raised, and spend 15 min answering it.",
+    "Finance: Summarize today's Finance article in one tweet-length sentence.",
+    "Data Science: Summarize today's Data Science article in one tweet-length sentence.",
+    "Medicine: Summarize today's Medicine article in one tweet-length sentence."
   ],
   "today": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "leetcode": "two-sum"
   }
 }
