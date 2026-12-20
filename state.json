@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-19",
+  "last_morning": "2026-12-20",
   "last_evening": "2026-12-15",
   "telegram_offset": 361685612,
   "leetcode": {
@@ -116,12 +116,12 @@
     "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
     "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
     "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
-    "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss"
+    "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+    "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+    "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+    "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss"
   ],
   "recent_assignments": [
-    "Medicine: Summarize today's Medicine article in one tweet-length sentence.",
-    "Finance: Connect today's Finance article to something from class or a project you're working on.",
-    "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
     "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
     "Finance: Read today's Finance article and write 3 bullet points on what you learned.",
     "Data Science: Read today's Data Science article and write 3 bullet points on what you learned.",
@@ -158,10 +158,13 @@
     "Medicine: Summarize today's Medicine article in one tweet-length sentence.",
     "Finance: Define credit spread in your notes, check the current ICE BofA US High Yield OAS on FRED, and write two sentences explaining why widening credit spreads signal danger for corporate earnings.",
     "Data Science: In a Python notebook, write a scoring function comparing standard 0/1 accuracy versus selective abstention (+1 correct, -1 incorrect, 0 abstain), and run it on a simulated array of 20 model confidence predictions.",
-    "Medicine: Note two primary procedural bottlenecks in traditional Phase 2 and 3 clinical trials that the FDA's new acceleration pilot aims to streamline."
+    "Medicine: Note two primary procedural bottlenecks in traditional Phase 2 and 3 clinical trials that the FDA's new acceleration pilot aims to streamline.",
+    "Finance: Read today's Finance article and write 3 bullet points on what you learned.",
+    "Data Science: Read today's Data Science article and write 3 bullet points on what you learned.",
+    "Medicine: Read today's Medicine article and write 3 bullet points on what you learned."
   ],
   "today": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "leetcode": "two-sum"
   }
 }
