@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-20",
+  "last_morning": "2026-12-22",
   "last_evening": "2026-12-15",
   "telegram_offset": 361685612,
   "leetcode": {
@@ -119,12 +119,12 @@
     "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
     "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
     "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
-    "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss"
+    "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+    "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+    "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+    "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss"
   ],
   "recent_assignments": [
-    "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
-    "Finance: Read today's Finance article and write 3 bullet points on what you learned.",
-    "Data Science: Read today's Data Science article and write 3 bullet points on what you learned.",
     "Medicine: Read today's Medicine article and write 3 bullet points on what you learned.",
     "Finance: Find one term in today's Finance article you didn't know; explain it in 2 sentences.",
     "Data Science: Find one term in today's Data Science article you didn't know; explain it in 2 sentences.",
@@ -161,10 +161,13 @@
     "Medicine: Note two primary procedural bottlenecks in traditional Phase 2 and 3 clinical trials that the FDA's new acceleration pilot aims to streamline.",
     "Finance: Read today's Finance article and write 3 bullet points on what you learned.",
     "Data Science: Read today's Data Science article and write 3 bullet points on what you learned.",
-    "Medicine: Read today's Medicine article and write 3 bullet points on what you learned."
+    "Medicine: Read today's Medicine article and write 3 bullet points on what you learned.",
+    "Finance: Explain in your notes why a company with massive cash flow can still face a credit downgrade, and note how a rating cut affects its cost of debt and WACC.",
+    "Data Science: In a Python notebook, write a minimal asynchronous script comparing a sequential loop of 5 fake URL calls (using time.sleep) against asyncio.gather (using asyncio.sleep) to measure runtime differences.",
+    "Medicine: Outline the three key steps of how CAR-T therapies are manufactured and administered, noting what makes autologous cell treatments logistically complex compared to small-molecule drugs."
   ],
   "today": {
-    "date": "2026-12-20",
+    "date": "2026-12-22",
     "leetcode": "two-sum"
   }
 }
