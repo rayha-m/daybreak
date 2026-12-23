@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-22",
+  "last_morning": "2026-12-23",
   "last_evening": "2026-12-15",
   "telegram_offset": 361685612,
   "leetcode": {
@@ -122,12 +122,12 @@
     "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
     "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
     "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-    "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss"
+    "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+    "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+    "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+    "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
   ],
   "recent_assignments": [
-    "Medicine: Read today's Medicine article and write 3 bullet points on what you learned.",
-    "Finance: Find one term in today's Finance article you didn't know; explain it in 2 sentences.",
-    "Data Science: Find one term in today's Data Science article you didn't know; explain it in 2 sentences.",
     "Medicine: Find one term in today's Medicine article you didn't know; explain it in 2 sentences.",
     "Finance: Summarize today's Finance article in one tweet-length sentence.",
     "Data Science: Summarize today's Data Science article in one tweet-length sentence.",
@@ -164,10 +164,13 @@
     "Medicine: Read today's Medicine article and write 3 bullet points on what you learned.",
     "Finance: Explain in your notes why a company with massive cash flow can still face a credit downgrade, and note how a rating cut affects its cost of debt and WACC.",
     "Data Science: In a Python notebook, write a minimal asynchronous script comparing a sequential loop of 5 fake URL calls (using time.sleep) against asyncio.gather (using asyncio.sleep) to measure runtime differences.",
-    "Medicine: Outline the three key steps of how CAR-T therapies are manufactured and administered, noting what makes autologous cell treatments logistically complex compared to small-molecule drugs."
+    "Medicine: Outline the three key steps of how CAR-T therapies are manufactured and administered, noting what makes autologous cell treatments logistically complex compared to small-molecule drugs.",
+    "Finance: Summarize today's Finance article in one tweet-length sentence.",
+    "Data Science: Summarize today's Data Science article in one tweet-length sentence.",
+    "Medicine: Summarize today's Medicine article in one tweet-length sentence."
   ],
   "today": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "leetcode": "two-sum"
   }
 }
