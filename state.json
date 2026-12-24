@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-23",
+  "last_morning": "2026-12-24",
   "last_evening": "2026-12-15",
   "telegram_offset": 361685612,
   "leetcode": {
@@ -125,12 +125,12 @@
     "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
     "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
     "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-    "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+    "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+    "https://news.ycombinator.com/item?id=51039205",
+    "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss"
   ],
   "recent_assignments": [
-    "Medicine: Find one term in today's Medicine article you didn't know; explain it in 2 sentences.",
-    "Finance: Summarize today's Finance article in one tweet-length sentence.",
-    "Data Science: Summarize today's Data Science article in one tweet-length sentence.",
     "Medicine: Summarize today's Medicine article in one tweet-length sentence.",
     "Finance: Connect today's Finance article to something from class or a project you're working on.",
     "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
@@ -167,10 +167,13 @@
     "Medicine: Outline the three key steps of how CAR-T therapies are manufactured and administered, noting what makes autologous cell treatments logistically complex compared to small-molecule drugs.",
     "Finance: Summarize today's Finance article in one tweet-length sentence.",
     "Data Science: Summarize today's Data Science article in one tweet-length sentence.",
-    "Medicine: Summarize today's Medicine article in one tweet-length sentence."
+    "Medicine: Summarize today's Medicine article in one tweet-length sentence.",
+    "Finance: Connect today's Finance article to something from class or a project you're working on.",
+    "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
+    "Medicine: Connect today's Medicine article to something from class or a project you're working on."
   ],
   "today": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "leetcode": "two-sum"
   }
 }
