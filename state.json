@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-24",
+  "last_morning": "2026-12-25",
   "last_evening": "2026-12-15",
   "telegram_offset": 361685612,
   "leetcode": {
@@ -128,12 +128,12 @@
     "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
     "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
     "https://news.ycombinator.com/item?id=51039205",
-    "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss"
+    "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
+    "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
   ],
   "recent_assignments": [
-    "Medicine: Summarize today's Medicine article in one tweet-length sentence.",
-    "Finance: Connect today's Finance article to something from class or a project you're working on.",
-    "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
     "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
     "Finance: Review the November CPI inflation report in fin5 and write a short paragraph explaining how a 3.7% annual inflation rate influences corporate earnings expectations and equity valuations.",
     "Data Science: Spin up a quick Python notebook to explore zero-shot text classification metrics, drawing inspiration from the Scikit-Ollama benchmarking techniques discussed in dat0.",
@@ -170,10 +170,13 @@
     "Medicine: Summarize today's Medicine article in one tweet-length sentence.",
     "Finance: Connect today's Finance article to something from class or a project you're working on.",
     "Data Science: Connect today's Data Science article to something from class or a project you're working on.",
-    "Medicine: Connect today's Medicine article to something from class or a project you're working on."
+    "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
+    "Finance: Read today's Finance article and write 3 bullet points on what you learned.",
+    "Data Science: Read today's Data Science article and write 3 bullet points on what you learned.",
+    "Medicine: Read today's Medicine article and write 3 bullet points on what you learned."
   ],
   "today": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "leetcode": "two-sum"
   }
 }
