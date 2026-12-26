@@ -1,5 +1,5 @@
 {
-  "last_morning": "2026-12-25",
+  "last_morning": "2026-12-26",
   "last_evening": "2026-12-15",
   "telegram_offset": 361685612,
   "leetcode": {
@@ -131,12 +131,12 @@
     "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
     "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
     "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+    "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+    "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+    "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss"
   ],
   "recent_assignments": [
-    "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
-    "Finance: Review the November CPI inflation report in fin5 and write a short paragraph explaining how a 3.7% annual inflation rate influences corporate earnings expectations and equity valuations.",
-    "Data Science: Spin up a quick Python notebook to explore zero-shot text classification metrics, drawing inspiration from the Scikit-Ollama benchmarking techniques discussed in dat0.",
     "Medicine: Write a 3-sentence summary of how AI and robotics automate IVF sperm selection based on med4, noting data inputs and clinical advantages.",
     "Finance: Find one term in today's Finance article you didn't know; explain it in 2 sentences.",
     "Data Science: Find one term in today's Data Science article you didn't know; explain it in 2 sentences.",
@@ -173,10 +173,13 @@
     "Medicine: Connect today's Medicine article to something from class or a project you're working on.",
     "Finance: Read today's Finance article and write 3 bullet points on what you learned.",
     "Data Science: Read today's Data Science article and write 3 bullet points on what you learned.",
-    "Medicine: Read today's Medicine article and write 3 bullet points on what you learned."
+    "Medicine: Read today's Medicine article and write 3 bullet points on what you learned.",
+    "Finance: Based on today's article on S&P 500 earnings concentration, define earnings growth concentration risk in your notes and list two valuation metrics (like forward P/E and P/S) you would analyze to assess if high earnings growth is priced in.",
+    "Data Science: In a Jupyter notebook, load a sample text dataset into a pandas DataFrame, write code to calculate headline character counts, and plot a distribution histogram using matplotlib.",
+    "Medicine: Read about the chatbot safety research article and list three prompt engineering guardrails or system rules developers can implement to prevent clinical AI models from capitulating under user pushback."
   ],
   "today": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "leetcode": "two-sum"
   }
 }
